@@ -51,7 +51,8 @@ Zone	Probability	Employees	Action
 🟠 Medium Risk	60–90%	83	Proactive talks, manager 1-on-1s
 🔴 High Risk	> 90%	616	Urgent attention — high chance of leaving
 Example Output
-<img width="859" height="547" alt="image" src="https://github.com/user-attachments/assets/c0070f69-2558-4396-ba78-fc341f2e1029" />
+<img width="992" height="622" alt="Screenshot 2026-12-14 090606" src="https://github.com/user-attachments/assets/d81a7c33-d290-4d7d-96e4-f5d86073abc8" />
+
 
 
 
