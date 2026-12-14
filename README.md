@@ -3,7 +3,7 @@
 This project analyzes employee data to understand **why people leave** and
 **predicts who is likely to leave next**, so managers can act early.
 
-Built with Python, pandas, scikit-learn, and matplotlib.
+Built with Python, pandas, numpy, scikit-learn, matplotlib, seaborn and imbalanced-learn
 
 ---
 
